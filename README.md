@@ -2,51 +2,43 @@
 - maintainer of [python-mysql-replication](https://github.com/julien-duponchelle/python-mysql-replication)
 - SW engineer at [Kakao](https://www.kakaocorp.com/page/?lang=en)
 
-# My contribution to open source includes...
-## [python-mysql-replication](https://github.com/noplay/python-mysql-replication)
-Pure Python implementation of MySQL replication protocol.
-| PR | summary | released in |
-| -- | ------- | ----------- |
-| [#342](https://github.com/noplay/python-mysql-replication/pull/342) | Fix description of table map event | [0.24](https://pypi.org/project/mysql-replication/0.24/) |
-| [#350](https://github.com/noplay/python-mysql-replication/pull/350) | Fix description of GTID interval | [0.25](https://pypi.org/project/mysql-replication/0.25/) |
-| [#351](https://github.com/noplay/python-mysql-replication/pull/351) | Add support for zerofill attribute for numeric datatypes | [0.25](https://pypi.org/project/mysql-replication/0.25/) |
-| [#352](https://github.com/noplay/python-mysql-replication/pull/352) | Fix formula for MySQL TIME datatype | [0.26](https://pypi.org/project/mysql-replication/0.26/) |
-| [#355](https://github.com/noplay/python-mysql-replication/pull/355) | Parse partition info in row event (>= MySQL 8.0.16) | [0.26](https://pypi.org/project/mysql-replication/0.26/) |
-| [#357](https://github.com/noplay/python-mysql-replication/pull/357) | Add support for end_log_pos parameter | [0.27](https://pypi.org/project/mysql-replication/0.27/) |
-| [#360](https://github.com/noplay/python-mysql-replication/pull/360) | Parse status variables in query event | [0.27](https://pypi.org/project/mysql-replication/0.27/) |
-| [#361](https://github.com/noplay/python-mysql-replication/pull/361) | Parse nullability in table map event | [0.27](https://pypi.org/project/mysql-replication/0.27/) |
-| [#369](https://github.com/noplay/python-mysql-replication/pull/369) | Improve parse of `mts_accessed_dbs` (Bug fix for PR#360) | [0.29](https://pypi.org/project/mysql-replication/0.29/) |
-| [#397](https://github.com/noplay/python-mysql-replication/pull/397) | Parse MariaDB-only status variables (Bug fix for PR#360) | [0.31](https://pypi.org/project/mysql-replication/0.31/) |
-| [#421](https://github.com/julien-duponchelle/python-mysql-replication/pull/421) | Fix typo in README.md | |
-| [#446](https://github.com/julien-duponchelle/python-mysql-replication/pull/446) | Implement optional metadata in table map event | |
-| [#449](https://github.com/julien-duponchelle/python-mysql-replication/pull/449) | Incorporated extension and anchor into docker compose file | |
+# Open-source contributions
 
-## [go-mysql](https://github.com/go-mysql-org/go-mysql)
-A powerful mysql toolset with Go
-| PR | summary | released in |
-| -- | ------- | ----------- |
-| [#813](https://github.com/go-mysql-org/go-mysql/pull/813) | Add VisibilityBitmap to TableMapEvent | | 
+Issues and pull requests I opened in public open-source repositories. Merged PRs are included in the PR count.
 
-## [mysql-server](https://github.com/mysql/mysql-server)
-(allegedly) The world's most popular open source database.
-| bug# | summary | released in |
-| -- | ------- | ----------- |
-| [#105144](https://bugs.mysql.com/bug.php?id=105144) | Update oudated system variable list | |
-| [#105297](https://bugs.mysql.com/bug.php?id=105297) | Fix length formula for null-bitmask field in table map event | |
-| [#105300](https://bugs.mysql.com/bug.php?id=105300) | Update oudated system variable list | |
+<!-- BEGIN OPEN SOURCE CONTRIBUTIONS -->
 
-## [kafka-python](https://github.com/dpkp/kafka-python)
-Python client for the Apache Kafka distributed stream processing system.
-| PR | summary | released in |
-| -- | ------- | ----------- |
-| [#2207](https://github.com/dpkp/kafka-python/pull/2207) | Fix description of kafka producer config | |
+| Repository | Issues | PRs | Merged PRs |
+| --- | ---: | ---: | ---: |
+| [julien-duponchelle/python-mysql-replication](https://github.com/julien-duponchelle/python-mysql-replication) | [7](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Aissue&type=issues) | [27](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [20](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) | [8](https://github.com/search?q=repo%3Asiteboon%2Fclaudecodeui+author%3Adongwook-chan+is%3Aissue&type=issues) | [32](https://github.com/search?q=repo%3Asiteboon%2Fclaudecodeui+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [11](https://github.com/search?q=repo%3Asiteboon%2Fclaudecodeui+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | [4](https://github.com/search?q=repo%3Acheaper-inference%2FOmniRoute+author%3Adongwook-chan+is%3Aissue&type=issues) | [4](https://github.com/search?q=repo%3Acheaper-inference%2FOmniRoute+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [4](https://github.com/search?q=repo%3Acheaper-inference%2FOmniRoute+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [dongwook-chan/cloudcli-plugin-codex-usage](https://github.com/dongwook-chan/cloudcli-plugin-codex-usage) | 0 | [3](https://github.com/search?q=repo%3Adongwook-chan%2Fcloudcli-plugin-codex-usage+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [3](https://github.com/search?q=repo%3Adongwook-chan%2Fcloudcli-plugin-codex-usage+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [python-mysql-replication-kr/python-mysql-replication](https://github.com/python-mysql-replication-kr/python-mysql-replication) | [10](https://github.com/search?q=repo%3Apython-mysql-replication-kr%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Aissue&type=issues) | [5](https://github.com/search?q=repo%3Apython-mysql-replication-kr%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Apython-mysql-replication-kr%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [vinzify/Agent-Session-Hub](https://github.com/vinzify/Agent-Session-Hub) | [2](https://github.com/search?q=repo%3Avinzify%2FAgent-Session-Hub+author%3Adongwook-chan+is%3Aissue&type=issues) | [2](https://github.com/search?q=repo%3Avinzify%2FAgent-Session-Hub+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Avinzify%2FAgent-Session-Hub+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [karstenpedersen/obsidian-vimium](https://github.com/karstenpedersen/obsidian-vimium) | [1](https://github.com/search?q=repo%3Akarstenpedersen%2Fobsidian-vimium+author%3Adongwook-chan+is%3Aissue&type=issues) | [2](https://github.com/search?q=repo%3Akarstenpedersen%2Fobsidian-vimium+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Akarstenpedersen%2Fobsidian-vimium+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [dpkp/kafka-python](https://github.com/dpkp/kafka-python) | [2](https://github.com/search?q=repo%3Adpkp%2Fkafka-python+author%3Adongwook-chan+is%3Aissue&type=issues) | [1](https://github.com/search?q=repo%3Adpkp%2Fkafka-python+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Adpkp%2Fkafka-python+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) | [1](https://github.com/search?q=repo%3Aagent-of-empires%2Fagent-of-empires+author%3Adongwook-chan+is%3Aissue&type=issues) | [1](https://github.com/search?q=repo%3Aagent-of-empires%2Fagent-of-empires+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Aagent-of-empires%2Fagent-of-empires+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [debezium/debezium-connector-spanner](https://github.com/debezium/debezium-connector-spanner) | 0 | [1](https://github.com/search?q=repo%3Adebezium%2Fdebezium-connector-spanner+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Adebezium%2Fdebezium-connector-spanner+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [drimaaa/test-github](https://github.com/drimaaa/test-github) | 0 | [1](https://github.com/search?q=repo%3Adrimaaa%2Ftest-github+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Adrimaaa%2Ftest-github+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | 0 | [1](https://github.com/search?q=repo%3Afirstcontributions%2Ffirst-contributions+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Afirstcontributions%2Ffirst-contributions+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [go-mysql-org/go-mysql](https://github.com/go-mysql-org/go-mysql) | 0 | [1](https://github.com/search?q=repo%3Ago-mysql-org%2Fgo-mysql+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Ago-mysql-org%2Fgo-mysql+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [hacktoberfestkorea/hacktoberfestkorea](https://github.com/hacktoberfestkorea/hacktoberfestkorea) | 0 | [1](https://github.com/search?q=repo%3Ahacktoberfestkorea%2Fhacktoberfestkorea+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Ahacktoberfestkorea%2Fhacktoberfestkorea+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [KIOS-Research/ImportPhotos](https://github.com/KIOS-Research/ImportPhotos) | 0 | [1](https://github.com/search?q=repo%3AKIOS-Research%2FImportPhotos+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3AKIOS-Research%2FImportPhotos+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [stablyai/orca](https://github.com/stablyai/orca) | [3](https://github.com/search?q=repo%3Astablyai%2Forca+author%3Adongwook-chan+is%3Aissue&type=issues) | [2](https://github.com/search?q=repo%3Astablyai%2Forca+author%3Adongwook-chan+is%3Apr&type=pullrequests) | 0 |
+| [debezium/debezium](https://github.com/debezium/debezium) | 0 | [2](https://github.com/search?q=repo%3Adebezium%2Fdebezium+author%3Adongwook-chan+is%3Apr&type=pullrequests) | 0 |
+| [mysql/mysql-server](https://github.com/mysql/mysql-server) ([MySQL Bugs reports](https://bugs.mysql.com/search.php?cmd=display&status=All&severity=all&reporter=15210918)) | [2](https://bugs.mysql.com/search.php?cmd=display&status=All&severity=all&reporter=15210918) | [1](https://github.com/search?q=repo%3Amysql%2Fmysql-server+author%3Adongwook-chan+is%3Apr&type=pullrequests) | 0 |
+| [Pseudo-Lab/huggingface-hackathon23](https://github.com/Pseudo-Lab/huggingface-hackathon23) | 0 | [1](https://github.com/search?q=repo%3APseudo-Lab%2Fhuggingface-hackathon23+author%3Adongwook-chan+is%3Apr&type=pullrequests) | 0 |
+| [rusuly/MySqlCdc](https://github.com/rusuly/MySqlCdc) | 0 | [1](https://github.com/search?q=repo%3Arusuly%2FMySqlCdc+author%3Adongwook-chan+is%3Apr&type=pullrequests) | 0 |
+| [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | [1](https://github.com/search?q=repo%3Aawslabs%2Fcli-agent-orchestrator+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
+| [blackbeam/rust-mysql-simple](https://github.com/blackbeam/rust-mysql-simple) | [1](https://github.com/search?q=repo%3Ablackbeam%2Frust-mysql-simple+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
+| [bpruitt-goddard/vscode-mermaid-syntax-highlight](https://github.com/bpruitt-goddard/vscode-mermaid-syntax-highlight) | [1](https://github.com/search?q=repo%3Abpruitt-goddard%2Fvscode-mermaid-syntax-highlight+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
+| [mgmeyers/obsidian-smart-typography](https://github.com/mgmeyers/obsidian-smart-typography) | [1](https://github.com/search?q=repo%3Amgmeyers%2Fobsidian-smart-typography+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
+| [the4thdoctor/pg_chameleon](https://github.com/the4thdoctor/pg_chameleon) ([bug discussion](https://github.com/the4thdoctor/pg_chameleon/commit/38c7a907c36b10053bc0db5232a1cc9ecbfacf83#commitcomment-68288638)) | [1](https://github.com/search?q=repo%3Athe4thdoctor%2Fpg_chameleon+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
+| [toggl/track-extension](https://github.com/toggl/track-extension) | [1](https://github.com/search?q=repo%3Atoggl%2Ftrack-extension+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
+| **Total** | **46** | **90** | **49** |
 
-## [pg_chameleon](https://github.com/the4thdoctor/pg_chameleon)
-MySQL to PostgreSQL replica system
-| Issue | summary | released in |
-| -- | ------- | ----------- |
-| [38c7a90](https://github.com/the4thdoctor/pg_chameleon/commit/38c7a907c36b10053bc0db5232a1cc9ecbfacf83#commitcomment-68371229) | The system crashes upon receiving DDL from MariaDB | [2.0.19](https://pypi.org/project/pg-chameleon/2.0.19/) |
-
+<!-- END OPEN SOURCE CONTRIBUTIONS -->
 
 # My contribution at work includes...
 ## TmaxTibero
