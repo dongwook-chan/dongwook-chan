@@ -78,12 +78,15 @@ def authored_items(login, connection):
 
 def contribution_counts(login, licenses):
     counts = defaultdict(Counter)
+    profile_owner = login.casefold()
     for connection, column in (("issues", "issues"), ("pullRequests", "prs")):
         public_items = authored_items(login, connection)
         print(f"Found {len(public_items)} public {column}.")
         for item in public_items:
             repo = item["repository"]
             name = repo["nameWithOwner"]
+            if name.split("/", 1)[0].casefold() == profile_owner:
+                continue
             license_id = (repo["licenseInfo"] or {}).get("spdxId")
             if license_id not in licenses and LICENSE_OVERRIDES.get(name) not in licenses:
                 continue

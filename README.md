@@ -4,7 +4,7 @@
 
 # Open-source contributions
 
-Issues and pull requests I opened in public open-source repositories. Merged PRs are included in the PR count.
+Issues and pull requests I opened in public open-source repositories owned by other accounts. Merged PRs are included in the PR count.
 
 <!-- BEGIN OPEN SOURCE CONTRIBUTIONS -->
 <!-- Last checked: 2026-12 -->
@@ -14,7 +14,6 @@ Issues and pull requests I opened in public open-source repositories. Merged PRs
 | [julien-duponchelle/python-mysql-replication](https://github.com/julien-duponchelle/python-mysql-replication) | [7](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Aissue&type=issues) | [27](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [20](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
 | [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) | [8](https://github.com/search?q=repo%3Asiteboon%2Fclaudecodeui+author%3Adongwook-chan+is%3Aissue&type=issues) | [32](https://github.com/search?q=repo%3Asiteboon%2Fclaudecodeui+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [11](https://github.com/search?q=repo%3Asiteboon%2Fclaudecodeui+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | [4](https://github.com/search?q=repo%3Acheaper-inference%2FOmniRoute+author%3Adongwook-chan+is%3Aissue&type=issues) | [4](https://github.com/search?q=repo%3Acheaper-inference%2FOmniRoute+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [4](https://github.com/search?q=repo%3Acheaper-inference%2FOmniRoute+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
-| [dongwook-chan/cloudcli-plugin-codex-usage](https://github.com/dongwook-chan/cloudcli-plugin-codex-usage) | 0 | [3](https://github.com/search?q=repo%3Adongwook-chan%2Fcloudcli-plugin-codex-usage+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [3](https://github.com/search?q=repo%3Adongwook-chan%2Fcloudcli-plugin-codex-usage+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
 | [python-mysql-replication-kr/python-mysql-replication](https://github.com/python-mysql-replication-kr/python-mysql-replication) | [10](https://github.com/search?q=repo%3Apython-mysql-replication-kr%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Aissue&type=issues) | [5](https://github.com/search?q=repo%3Apython-mysql-replication-kr%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Apython-mysql-replication-kr%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
 | [vinzify/Agent-Session-Hub](https://github.com/vinzify/Agent-Session-Hub) | [2](https://github.com/search?q=repo%3Avinzify%2FAgent-Session-Hub+author%3Adongwook-chan+is%3Aissue&type=issues) | [2](https://github.com/search?q=repo%3Avinzify%2FAgent-Session-Hub+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Avinzify%2FAgent-Session-Hub+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
 | [karstenpedersen/obsidian-vimium](https://github.com/karstenpedersen/obsidian-vimium) | [1](https://github.com/search?q=repo%3Akarstenpedersen%2Fobsidian-vimium+author%3Adongwook-chan+is%3Aissue&type=issues) | [2](https://github.com/search?q=repo%3Akarstenpedersen%2Fobsidian-vimium+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Akarstenpedersen%2Fobsidian-vimium+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
@@ -37,7 +36,7 @@ Issues and pull requests I opened in public open-source repositories. Merged PRs
 | [mgmeyers/obsidian-smart-typography](https://github.com/mgmeyers/obsidian-smart-typography) | [1](https://github.com/search?q=repo%3Amgmeyers%2Fobsidian-smart-typography+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
 | [the4thdoctor/pg_chameleon](https://github.com/the4thdoctor/pg_chameleon) ([bug discussion](https://github.com/the4thdoctor/pg_chameleon/commit/38c7a907c36b10053bc0db5232a1cc9ecbfacf83#commitcomment-68288638)) | [1](https://github.com/search?q=repo%3Athe4thdoctor%2Fpg_chameleon+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
 | [toggl/track-extension](https://github.com/toggl/track-extension) | [1](https://github.com/search?q=repo%3Atoggl%2Ftrack-extension+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
-| **Total** | **46** | **90** | **49** |
+| **Total** | **46** | **87** | **46** |
 
 <!-- END OPEN SOURCE CONTRIBUTIONS -->
 
