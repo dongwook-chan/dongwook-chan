@@ -7,6 +7,7 @@
 Issues and pull requests I opened in public open-source repositories. Merged PRs are included in the PR count.
 
 <!-- BEGIN OPEN SOURCE CONTRIBUTIONS -->
+<!-- Last checked: 2026-12 -->
 
 | Repository | Issues | PRs | Merged PRs |
 | --- | ---: | ---: | ---: |
