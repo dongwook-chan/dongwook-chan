@@ -11,11 +11,11 @@ from urllib.request import urlopen
 START = "<!-- BEGIN OPEN SOURCE CONTRIBUTIONS -->"
 END = "<!-- END OPEN SOURCE CONTRIBUTIONS -->"
 README = Path(__file__).resolve().parents[1] / "README.md"
+EXCLUDED_REPOSITORIES = {"python-mysql-replication-kr/python-mysql-replication"}
 
 # Licenses confirmed in the repository when GitHub does not identify them.
 LICENSE_OVERRIDES = {
     "julien-duponchelle/python-mysql-replication": "Apache-2.0",  # README
-    "python-mysql-replication-kr/python-mysql-replication": "Apache-2.0",  # README
     "mysql/mysql-server": "GPL-2.0-only",  # LICENSE
     "rusuly/MySqlCdc": "MIT",  # LICENSE
 }
@@ -86,6 +86,8 @@ def contribution_counts(login, licenses):
             repo = item["repository"]
             name = repo["nameWithOwner"]
             if name.split("/", 1)[0].casefold() == profile_owner:
+                continue
+            if name.casefold() in EXCLUDED_REPOSITORIES:
                 continue
             license_id = (repo["licenseInfo"] or {}).get("spdxId")
             if license_id not in licenses and LICENSE_OVERRIDES.get(name) not in licenses:
