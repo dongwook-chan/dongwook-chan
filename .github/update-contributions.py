@@ -11,7 +11,10 @@ from urllib.request import urlopen
 START = "<!-- BEGIN OPEN SOURCE CONTRIBUTIONS -->"
 END = "<!-- END OPEN SOURCE CONTRIBUTIONS -->"
 README = Path(__file__).resolve().parents[1] / "README.md"
-EXCLUDED_REPOSITORIES = {"python-mysql-replication-kr/python-mysql-replication"}
+EXCLUDED_REPOSITORIES = {
+    "drimaaa/test-github",
+    "python-mysql-replication-kr/python-mysql-replication",
+}
 
 # Licenses confirmed in the repository when GitHub does not identify them.
 LICENSE_OVERRIDES = {
