@@ -4,8 +4,6 @@
 
 # Open-source contributions
 
-Issues and pull requests I opened in public open-source repositories owned by other accounts. Merged PRs are included in the PR count.
-
 <!-- BEGIN OPEN SOURCE CONTRIBUTIONS -->
 <!-- Last checked: 2026-12 -->
 
