@@ -21,7 +21,7 @@
 | [go-mysql-org/go-mysql](https://github.com/go-mysql-org/go-mysql) | 0 | [1](https://github.com/search?q=repo%3Ago-mysql-org%2Fgo-mysql+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Ago-mysql-org%2Fgo-mysql+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
 | [hacktoberfestkorea/hacktoberfestkorea](https://github.com/hacktoberfestkorea/hacktoberfestkorea) | 0 | [1](https://github.com/search?q=repo%3Ahacktoberfestkorea%2Fhacktoberfestkorea+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3Ahacktoberfestkorea%2Fhacktoberfestkorea+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
 | [KIOS-Research/ImportPhotos](https://github.com/KIOS-Research/ImportPhotos) | 0 | [1](https://github.com/search?q=repo%3AKIOS-Research%2FImportPhotos+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [1](https://github.com/search?q=repo%3AKIOS-Research%2FImportPhotos+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
-| [stablyai/orca](https://github.com/stablyai/orca) | [3](https://github.com/search?q=repo%3Astablyai%2Forca+author%3Adongwook-chan+is%3Aissue&type=issues) | [2](https://github.com/search?q=repo%3Astablyai%2Forca+author%3Adongwook-chan+is%3Apr&type=pullrequests) | 0 |
+| [stablyai/orca](https://github.com/stablyai/orca) | [3](https://github.com/search?q=repo%3Astablyai%2Forca+author%3Adongwook-chan+is%3Aissue&type=issues) | [3](https://github.com/search?q=repo%3Astablyai%2Forca+author%3Adongwook-chan+is%3Apr&type=pullrequests) | 0 |
 | [debezium/debezium](https://github.com/debezium/debezium) | 0 | [2](https://github.com/search?q=repo%3Adebezium%2Fdebezium+author%3Adongwook-chan+is%3Apr&type=pullrequests) | 0 |
 | [mysql/mysql-server](https://github.com/mysql/mysql-server) ([MySQL Bugs reports](https://bugs.mysql.com/search.php?cmd=display&status=All&severity=all&reporter=15210918)) | [2](https://bugs.mysql.com/search.php?cmd=display&status=All&severity=all&reporter=15210918) | [1](https://github.com/search?q=repo%3Amysql%2Fmysql-server+author%3Adongwook-chan+is%3Apr&type=pullrequests) | 0 |
 | [Pseudo-Lab/huggingface-hackathon23](https://github.com/Pseudo-Lab/huggingface-hackathon23) | 0 | [1](https://github.com/search?q=repo%3APseudo-Lab%2Fhuggingface-hackathon23+author%3Adongwook-chan+is%3Apr&type=pullrequests) | 0 |
@@ -32,7 +32,7 @@
 | [mgmeyers/obsidian-smart-typography](https://github.com/mgmeyers/obsidian-smart-typography) | [1](https://github.com/search?q=repo%3Amgmeyers%2Fobsidian-smart-typography+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
 | [the4thdoctor/pg_chameleon](https://github.com/the4thdoctor/pg_chameleon) ([bug discussion](https://github.com/the4thdoctor/pg_chameleon/commit/38c7a907c36b10053bc0db5232a1cc9ecbfacf83#commitcomment-68288638)) | [1](https://github.com/search?q=repo%3Athe4thdoctor%2Fpg_chameleon+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
 | [toggl/track-extension](https://github.com/toggl/track-extension) | [1](https://github.com/search?q=repo%3Atoggl%2Ftrack-extension+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
-| **Total** | **37** | **87** | **44** |
+| **Total** | **37** | **88** | **44** |
 
 <!-- END OPEN SOURCE CONTRIBUTIONS -->
 
