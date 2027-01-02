@@ -9,7 +9,7 @@
 
 | Repository | Issues | PRs | Merged PRs |
 | --- | ---: | ---: | ---: |
-| [julien-duponchelle/python-mysql-replication](https://github.com/julien-duponchelle/python-mysql-replication) | [7](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Aissue&type=issues) | [29](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [22](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
+| [julien-duponchelle/python-mysql-replication](https://github.com/julien-duponchelle/python-mysql-replication) | [7](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Aissue&type=issues) | [36](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [29](https://github.com/search?q=repo%3Ajulien-duponchelle%2Fpython-mysql-replication+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
 | [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) | [9](https://github.com/search?q=repo%3Asiteboon%2Fclaudecodeui+author%3Adongwook-chan+is%3Aissue&type=issues) | [38](https://github.com/search?q=repo%3Asiteboon%2Fclaudecodeui+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [12](https://github.com/search?q=repo%3Asiteboon%2Fclaudecodeui+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
 | [stablyai/orca](https://github.com/stablyai/orca) | [13](https://github.com/search?q=repo%3Astablyai%2Forca+author%3Adongwook-chan+is%3Aissue&type=issues) | [13](https://github.com/search?q=repo%3Astablyai%2Forca+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [4](https://github.com/search?q=repo%3Astablyai%2Forca+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | [4](https://github.com/search?q=repo%3Acheaper-inference%2FOmniRoute+author%3Adongwook-chan+is%3Aissue&type=issues) | [4](https://github.com/search?q=repo%3Acheaper-inference%2FOmniRoute+author%3Adongwook-chan+is%3Apr&type=pullrequests) | [4](https://github.com/search?q=repo%3Acheaper-inference%2FOmniRoute+author%3Adongwook-chan+is%3Apr+is%3Amerged&type=pullrequests) |
@@ -32,7 +32,7 @@
 | [mgmeyers/obsidian-smart-typography](https://github.com/mgmeyers/obsidian-smart-typography) | [1](https://github.com/search?q=repo%3Amgmeyers%2Fobsidian-smart-typography+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
 | [the4thdoctor/pg_chameleon](https://github.com/the4thdoctor/pg_chameleon) ([bug discussion](https://github.com/the4thdoctor/pg_chameleon/commit/38c7a907c36b10053bc0db5232a1cc9ecbfacf83#commitcomment-68288638)) | [1](https://github.com/search?q=repo%3Athe4thdoctor%2Fpg_chameleon+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
 | [toggl/track-extension](https://github.com/toggl/track-extension) | [1](https://github.com/search?q=repo%3Atoggl%2Ftrack-extension+author%3Adongwook-chan+is%3Aissue&type=issues) | 0 | 0 |
-| **Total** | **47** | **100** | **51** |
+| **Total** | **47** | **107** | **58** |
 
 <!-- END OPEN SOURCE CONTRIBUTIONS -->
 
